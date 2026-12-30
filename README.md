@@ -2,6 +2,17 @@
 
 Personal Book Tracker helps readers organize their books in one place. Sign in with Google to maintain reading, completed, wishlist, and favourite lists, record progress and notes, and see an overview on the dashboard. Each account has its own books.
 
+## Screenshots
+
+### Dashboard
+![Book dashboard showing reading progress and book categories](screenshots/dashboard.png)
+
+### Currently reading
+![Currently reading list with book details and notes](screenshots/reading-list.png)
+
+### Add a book
+![Add New Book form](screenshots/add-book.png)
+
 ## How it works
 
 The Next.js web app talks to an Express API, which stores users and books in MongoDB. Google OAuth handles sign-in; the API maintains the session in an HTTP-only JWT cookie. Readers can add, edit, delete, sort, and browse their books.
